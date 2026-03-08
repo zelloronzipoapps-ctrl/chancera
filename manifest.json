@@ -1,0 +1,23 @@
+{
+  "name": "CAPTION ASL Translation",
+  "short_name": "CAPTION",
+  "description": "Real-time ASL to Speech and Speech to Text Translation for accessible communication.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1B4F97",
+  "theme_color": "#1B4F97",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
